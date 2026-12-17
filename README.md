@@ -14,6 +14,7 @@ See this [blog post](https://domwil.co.uk/posts/kalman/) to understand why the l
 - Measurements for modelling sensors / observations
   - Linear or Non-linear
 - Single measurement Kalman filter (Kalman1M) or multi-measurment / multi-rate (Kalman)
+- Error-State Kalman Filter (ErrorStateKalman) for states on manifolds, e.g. attitude quaternions (see `examples/eskf_attitude.rs`)
 
 ## Quickstart
 The example below is a position and velocity 2 state Kalman filter with position measurements.
